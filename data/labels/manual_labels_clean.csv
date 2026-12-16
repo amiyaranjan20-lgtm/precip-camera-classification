@@ -1,0 +1,41 @@
+file,station,camera,label,start_s,end_s,labelled_min,status,notes
+rain_2026-01-27_22-46-38.mp4,greenville,1920x1080 @25fps,snow,0,30,0.5,use,
+rain_2026-01-28_15-57-47.mp4,apogee,3840x2160 @20fps,snow,0,90,1.5,use,
+rain_2026-01-28_16-00-57.mp4,apogee,3840x2160 @20fps,snow,0,30,0.5,use,
+rain_2026-01-29_19-11-56.mp4,greenville,1920x1080 @25fps,no_precip,0,21570,359.5,use,
+rain_2026-02-01_16-35-47.mp4,greenville,1920x1080 @25fps,no_precip,0,96,1.6,use,
+rain_2026-02-01_17-22-38.mp4,greenville,1920x1080 @25fps,no_precip,0,9090,151.5,use,
+rain_2026-02-07_20-38-53.mp4,greenville,1920x1080 @25fps,no_precip,0,12534,208.9,use,
+rain_2026-12-04_13-45-00.mp4,apogee,1920x1080 @25fps,rain,1,30,0.5,use,
+rain_2026-12-04_13-46-04.mp4,apogee,1920x1080 @25fps,rain,420,8520,135.0,use,
+rain_2026-12-04_18-21-51.mp4,apogee,1920x1080 @25fps,snow,45,55,0.2,use,
+rain_2026-12-04_18-25-31.mp4,apogee,1920x1080 @25fps,snow,0,60,1.0,use,
+rain_2026-12-04_18-35-28.mp4,apogee,1920x1080 @25fps,snow,0,30,0.5,use,
+rain_2026-12-04_18-36-31.mp4,apogee,1920x1080 @25fps,snow,300,330,0.5,use,
+rain_2026-12-04_18-42-48.mp4,apogee,1920x1080 @25fps,snow,0,1286,21.4,use,"take as much frames as possible , this has proper snow"
+snow_2026-01-04_17-33-19.mp4,apogee,3840x2160 @20fps,rain,4680,4860,3.0,use,night greyscale (IR); user-verified segment
+snow_2026-01-04_17-33-19.mp4,apogee,3840x2160 @20fps,rain,22800,22920,2.0,use,night greyscale (IR); user-verified segment
+snow_2026-01-04_17-33-19.mp4,apogee,3840x2160 @20fps,rain,41847,41880,0.6,use,night greyscale (IR); user-verified segment
+snow_2026-01-07_17-47-55.mp4,apogee,3840x2160 @20fps,rain,25320,25980,11.0,use,"rain, greyscale night; corrected by user 12 Dec"
+snow_2026-01-07_17-47-55.mp4,apogee,3840x2160 @20fps,snow,26580,27240,11.0,use,snow; corrected by user 12 Dec (07:13-07:23 transition left out)
+snow_2026-01-23_01-11-42.mp4,greenville,1920x1080 @12fps grey,no_precip,0,47184,786.4,grey_no_precip_keep_few,
+snow_2026-01-26_00-57-53.mp4,greenville,1920x1080 @25fps,no_precip,0,8,0.1,use,
+snow_2026-01-26_01-00-00.mp4,greenville,1920x1080 @15fps,no_precip,0,50,0.8,use,
+snow_2026-01-27_22-46-07.mp4,greenville,1920x1080 @25fps,snow,0,30,0.5,use,
+snow_2026-01-27_22-47-10.mp4,greenville,1920x1080 @25fps,snow,0,745,12.4,use,
+snow_2026-01-27_23-00-42.mp4,greenville,1920x1080 @25fps,snow,0,150,2.5,use,
+snow_2026-01-28_06-39-44.mp4,greenville,1920x1080 @12fps grey,no_precip,0,288,4.8,grey_no_precip_keep_few,
+snow_2026-01-28_09-17-53.mp4,greenville,1920x1080 @12fps grey,no_precip,0,162,2.7,grey_no_precip_keep_few,
+snow_2026-01-28_15-57-15.mp4,apogee,3840x2160 @20fps,snow,0,30,0.5,use,
+snow_2026-01-28_15-59-22.mp4,apogee,3840x2160 @20fps,snow,0,90,1.5,use,
+snow_2026-01-28_16-01-29.mp4,apogee,3840x2160 @20fps,snow,0,450,7.5,use,
+snow_2026-01-28_23-13-00.mp4,greenville,1920x1080 @25fps,no_precip,0,720,12.0,use,
+snow_2026-02-11_18-17-58.mp4,greenville,1920x1080 @12fps,no_precip,0,30,0.5,use,
+snow_2026-02-18_07-57-14.mp4,greenville,1920x1080 @25fps,snow,0,1775,29.6,use,
+snow_2026-12-04_13-44-28.mp4,apogee,1920x1080 @25fps,rain,1,30,0.5,use,
+snow_2026-12-04_18-21-19.mp4,apogee,1920x1080 @25fps,snow,15,30,0.2,use,
+snow_2026-12-04_18-24-59.mp4,apogee,1920x1080 @25fps,snow,25,30,0.1,use,
+snow_2026-12-04_18-34-56.mp4,apogee,1920x1080 @25fps,rain,14,26,0.2,use,
+snow_2026-12-04_18-36-00.mp4,apogee,1920x1080 @25fps,snow,0,30,0.5,use,
+snow_2026-12-04_18-42-16.mp4,apogee,1920x1080 @25fps,snow,0,30,0.5,use,
+snow_2026-01-07_17-47-55.mp4,apogee,3840x2160 @20fps,no_precip,900,19800,315.0,use,"dry greyscale night 00:15:00-05:30:00, verified by user 12 Dec"
